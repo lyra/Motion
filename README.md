@@ -1,3 +1,9 @@
+
+> [!WARNING]
+> This repository is deprecated and no longer maintained.
+> 
+> Please check the [documentation](https://payzen.io/).
+
 ### **Important: This fork of CosmicMind Motion Library sets the iOS deployment target to 11.0 to allow build the library with Xcode 15.**
 
 # Motion
